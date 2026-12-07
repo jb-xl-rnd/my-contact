@@ -1,0 +1,48 @@
+# Jonathan Beer
+
+> Developer and physicist. Independent consultant. I work with seed–Series A founders, turning research papers and rough ideas into working prototypes you can put in front of users.
+
+Founders come to me with an idea that isn't fully formed, and I turn it into a first version of the business: rough, but running, and built to grow. I can cover most of a product myself, from hardware to the web app, so it happens fast. Much of the work comes before anything is built, when I rework the product, and sometimes the business, into a version small enough to build now.
+
+If you have a hard problem and a short runway, we'll probably get along.
+
+## In the open
+
+- [SolidCraft](https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr+author%3Ajb-xl-rnd): open-source CAD. Pull requests and bug reports.
+- [macOS setup](https://github.com/jb-xl-rnd/jb-macos-setup): a fresh Mac to my working machine in one command.
+- Coming soon: agent tooling, and a game.
+- Code: https://github.com/jb-xl-rnd
+
+## Stack
+
+Tools I reach for most often:
+
+- **Raspberry Pi** — embedded systems and IoT prototyping
+- **Linux / Ansible** — system administration and infrastructure automation
+- **AI integration** — applying models to real product problems
+- **Agent tooling** — getting engineering work out of coding agents
+- **CAD** — parametric design
+- **Python** — primary language for research and backend work
+- **PCB Design** — boards for prototypes that need their own hardware
+- **Prototyping** — fast, scrappy builds to test whether an idea works
+- **GameDev** — for fun
+- **3D Printing** — enclosures and mechanical parts for prototypes
+
+## What I do
+
+Four things, roughly in order of how much I charge for them:
+
+1. **Consulting for startups** — active
+2. **Startup strategy & planning** — active
+3. **Project management** — selective
+4. **Game development** — for fun
+
+## Working with
+
+Seed–Series A founders. Remote.
+
+## Contact
+
+**Location**: Morristown, NJ 07960
+**Professional inquiries**: jb@[one of the startups I'm working on].com
+**Urgent / referrals**: Contact through Noga at Red Oaks

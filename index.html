@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Jonathan Beer — Developer / Physicist</title>
+<meta name="description" content="Independent consultant working with seed–Series A founders, turning research papers and rough ideas into working prototypes." />
+<meta property="og:title" content="Jonathan Beer — Developer / Physicist" />
+<meta property="og:description" content="Independent consultant working with seed–Series A founders, turning research papers and rough ideas into working prototypes." />
+<meta property="og:url" content="https://jonathanbeer.me/" />
+<meta property="og:type" content="website" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Jonathan Beer",
+  "url": "https://jonathanbeer.me/",
+  "jobTitle": "Developer and physicist",
+  "description": "Independent consultant working with seed to Series A founders, turning research papers and rough ideas into working prototypes.",
+  "knowsAbout": ["Rapid prototyping", "AI integration", "Agent tooling", "Raspberry Pi", "Linux", "Ansible", "CAD", "Python", "PCB design", "3D printing", "Game development"],
+  "sameAs": ["https://github.com/jb-xl-rnd"]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg:       #0E0E0E;
+    --ink:      #E8E6E1;
+    --ink-soft: #CFCBC3;
+    --ink-mute: #8A857C;
+    --paper:    #161616;
+    --accent:   oklch(62% 0.14 42);
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+    --mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: var(--bg); color: var(--ink); }
+  body {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid color-mix(in oklch, var(--ink) 28%, transparent);
+  }
+  a:hover { border-bottom-color: var(--accent); color: var(--accent); }
+  ::selection { background: var(--accent); color: var(--bg); }
+
+  .page { max-width: 720px; margin: 0 auto; padding: 88px 32px 96px; }
+
+  /* Hero */
+  .hero { padding-bottom: 56px; }
+  .kicker {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin-bottom: 28px;
+  }
+  h1.name {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: clamp(34px, 4.6vw, 52px);
+    line-height: 1.08;
+    letter-spacing: -0.01em;
+    margin: 0 0 28px;
+    color: var(--ink);
+    text-wrap: balance;
+  }
+  h1.name::before { content: "$ "; color: var(--accent); }
+  h1.name em { font-style: normal; color: var(--accent); font-weight: 500; }
+  .tagline {
+    font-family: var(--sans);
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+    margin: 0 0 28px;
+    text-wrap: pretty;
+  }
+  .status {
+    font-family: var(--mono);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+  }
+  .status .dot { color: var(--accent); }
+
+  /* Sections */
+  section {
+    padding: 44px 0;
+    border-top: 1px solid color-mix(in oklch, var(--ink) 10%, transparent);
+  }
+  section h2 {
+    font-family: var(--mono);
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-mute);
+    margin: 0 0 20px;
+  }
+  section p {
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink);
+    margin: 0 0 14px;
+    text-wrap: pretty;
+  }
+  section p:last-child { margin-bottom: 0; }
+  section p.closer {
+    color: var(--ink-soft);
+    margin-top: 18px;
+  }
+
+  /* Stack tags */
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag {
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 6px 12px;
+    border: 1px solid color-mix(in oklch, var(--ink) 18%, transparent);
+    border-radius: 999px;
+    color: var(--ink-soft);
+    background: transparent;
+  }
+  .tag:hover { border-color: var(--accent); color: var(--accent); }
+
+  /* What I do list */
+  .work-list { list-style: none; padding: 0; margin: 0; }
+  .work-list li {
+    display: grid;
+    grid-template-columns: 32px 1fr auto;
+    align-items: baseline;
+    gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid color-mix(in oklch, var(--ink) 8%, transparent);
+    font-family: var(--mono);
+    font-size: 14px;
+  }
+  .work-list li:last-child { border-bottom: none; }
+  .work-list .idx { font-size: 12px; color: var(--ink-mute); letter-spacing: 0.05em; }
+  .work-list .what { color: var(--ink); font-family: var(--sans); font-size: 16px; }
+  .work-list .status-tag { font-size: 12px; color: var(--ink-mute); text-transform: uppercase; letter-spacing: 0.1em; }
+  .work-list .status-tag.active { color: var(--accent); }
+
+  /* In the open */
+  .open-list { list-style: none; padding: 0; margin: 0; }
+  .open-list li {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    gap: 6px 16px;
+    padding: 16px 0;
+    border-bottom: 1px solid color-mix(in oklch, var(--ink) 8%, transparent);
+  }
+  .open-list li:last-child { border-bottom: none; }
+  .open-list .what { justify-self: start; font-family: var(--sans); font-size: 16px; color: var(--ink); }
+  .open-list .desc { grid-column: 1 / -1; font-size: 15px; line-height: 1.55; color: var(--ink-soft); margin: 0; }
+  .open-list .status-tag { font-family: var(--mono); font-size: 12px; color: var(--ink-mute); text-transform: uppercase; letter-spacing: 0.1em; }
+  .open-list .status-tag.active { color: var(--accent); }
+
+  /* Contact */
+  .contact-line {
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.55;
+    color: var(--ink);
+    margin: 0 0 14px;
+  }
+  .contact-line .blank {
+    color: var(--accent);
+    border-bottom: 1px solid var(--accent);
+    padding: 0 4px;
+    font-style: italic;
+  }
+  .contact-line .dim { color: var(--ink-mute); }
+  .contact-aside {
+    font-family: var(--sans);
+    font-size: 15px;
+    color: var(--ink-soft);
+    margin: 0;
+  }
+
+  /* Footer */
+  footer.foot {
+    margin-top: 64px;
+    padding-top: 24px;
+    border-top: 1px solid color-mix(in oklch, var(--ink) 10%, transparent);
+    display: flex;
+    justify-content: space-between;
+    font-family: var(--mono);
+    font-size: 12px;
+    color: var(--ink-mute);
+    letter-spacing: 0.04em;
+  }
+  footer.foot a { border: none; color: var(--ink-mute); }
+  footer.foot a:hover { color: var(--accent); }
+
+  @media (max-width: 640px) {
+    .page { padding: 48px 22px 72px; }
+    .hero { padding-bottom: 40px; }
+    section { padding: 36px 0; }
+  }
+</style>
+</head>
+<body>
+
+  <main class="page">
+
+    <section class="hero">
+      <div class="kicker">Jonathan Beer — Developer / Physicist</div>
+      <h1 class="name">Hard problems,<br/>shipped as <em>prototypes</em>.</h1>
+      <p class="tagline">Independent consultant. I work with seed–Series&nbsp;A founders, turning research papers and rough ideas into working prototypes you can put in front of users.</p>
+    </section>
+
+    <section>
+      <h2>About</h2>
+      <p>Founders come to me with an idea that isn't fully formed, and I turn it into a first version of the business: rough, but running, and built to grow. I can cover most of a product myself, from hardware to the web app, so it happens fast. Much of the work comes before anything is built, when I rework the product, and sometimes the business, into a version small enough to build now.</p>
+      <p class="closer">If you have a hard problem and a short runway, we'll probably get along.</p>
+    </section>
+
+    <section>
+      <h2>In the open</h2>
+      <ul class="open-list">
+        <li><a class="what" href="https://github.com/tangency-labs/solidcraft/pulls?q=is%3Apr+author%3Ajb-xl-rnd" target="_blank" rel="noopener">SolidCraft</a><span class="status-tag active">Contributor</span>
+          <p class="desc">Open-source CAD. Pull requests and bug reports.</p></li>
+        <li><a class="what" href="https://github.com/jb-xl-rnd/jb-macos-setup" target="_blank" rel="noopener">macOS setup</a><span class="status-tag">Public</span>
+          <p class="desc">A fresh Mac to my working machine in one command.</p></li>
+        <li><span class="what">Coming soon</span>
+          <p class="desc">Agent tooling, and a game.</p></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Stack</h2>
+      <div class="tags">
+        <span class="tag">Raspberry Pi</span>
+        <span class="tag">Linux / Ansible</span>
+        <span class="tag">AI integration</span>
+        <span class="tag">Agent tooling</span>
+        <span class="tag">CAD</span>
+        <span class="tag">Python</span>
+        <span class="tag">PCB Design</span>
+        <span class="tag">Prototyping</span>
+        <span class="tag">GameDev</span>
+        <span class="tag">3D Printing</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>What I do</h2>
+      <ul class="work-list">
+        <li><span class="idx">01</span><span class="what">Consulting for startups</span><span class="status-tag active">Active</span></li>
+        <li><span class="idx">02</span><span class="what">Startup strategy &amp; planning</span><span class="status-tag active">Active</span></li>
+        <li><span class="idx">03</span><span class="what">Project management</span><span class="status-tag">Selective</span></li>
+        <li><span class="idx">04</span><span class="what">Game development</span><span class="status-tag">For fun</span></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p class="contact-line">Reach me at <span class="blank">jb</span> @ <span class="blank">one of the startups I'm working on</span><span class="dim"> . com</span></p>
+      <p class="contact-aside">If you really need to reach me, bother <b style="color:var(--ink);">Noga</b> at Red Oaks.</p>
+    </section>
+
+    <footer class="foot">
+      <div>© 2026 · Jonathan Beer</div>
+      <div><a href="https://github.com/jb-xl-rnd" target="_blank" rel="noopener">GitHub ↗</a></div>
+    </footer>
+
+  </main>
+
+</body>
+</html>
