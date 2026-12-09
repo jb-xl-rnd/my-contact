@@ -76,7 +76,17 @@
     color: var(--ink);
     text-wrap: balance;
   }
-  h1.name::before { content: "$ "; color: var(--accent); }
+  /* The $ wears a leather cowboy hat, tipped back. Its browns are the one colour outside the palette, on purpose. */
+  h1.name .prompt { position: relative; display: inline-block; color: var(--accent); }
+  h1.name .hat {
+    position: absolute; overflow: visible; pointer-events: none;
+    width: 1.10em; left: -0.10em; top: -0.35em;
+    transform: rotate(21deg); transform-origin: 30% 90%;
+  }
+  h1.name .hat path { stroke: var(--bg); stroke-width: 5; paint-order: stroke; stroke-linejoin: round; }
+  h1.name .hat .c { fill: oklch(47% 0.075 55); }
+  h1.name .hat .r { fill: oklch(53% 0.08 58); }
+  h1.name .hat .b { fill: var(--ink-mute); }
   h1.name em { font-style: normal; color: var(--accent); font-weight: 500; }
   .tagline {
     font-family: var(--sans);
@@ -220,7 +230,11 @@
 
     <section class="hero">
       <div class="kicker">Jonathan Beer — Developer / Physicist</div>
-      <h1 class="name">Hard problems,<br/>shipped as <em>prototypes</em>.</h1>
+      <h1 class="name"><span class="prompt" aria-hidden="true">$<svg class="hat" viewBox="0 0 120 64" aria-hidden="true" focusable="false">
+  <path class="c" d="M33 52 C31 36 34 15 44 10 C50 7 54 13 60 14 C66 13 70 7 76 10 C86 15 89 36 87 52 Z"/>
+  <path class="b" d="M33 44 C50 47 70 47 87 44 L87.5 52 C70 54.5 50 54.5 32.5 52 Z"/>
+  <path class="r" d="M2 40 C12 50 34 53 60 53 C86 53 108 50 118 40 C116 52 96 62 60 62 C24 62 4 52 2 40 Z"/>
+</svg></span> Hard problems,<br/>shipped as <em>prototypes</em>.</h1>
       <p class="tagline">Independent consultant. I work with seed–Series&nbsp;A founders, turning research papers and rough ideas into working prototypes you can put in front of users.</p>
     </section>
 
